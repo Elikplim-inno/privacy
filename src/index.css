@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 45 100% 98%;
+    --foreground: 140 20% 8%;
+
+    --card: 45 100% 96%;
+    --card-foreground: 140 20% 8%;
+
+    --popover: 45 100% 98%;
+    --popover-foreground: 140 20% 8%;
+
+    --primary: 140 65% 35%;
+    --primary-foreground: 45 100% 95%;
+    --primary-glow: 140 45% 55%;
+
+    --secondary: 45 85% 85%;
+    --secondary-foreground: 140 20% 8%;
+
+    --muted: 45 50% 92%;
+    --muted-foreground: 140 15% 45%;
+
+    --accent: 45 90% 88%;
+    --accent-foreground: 140 20% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 45 100% 95%;
+
+    --border: 45 30% 88%;
+    --input: 45 30% 88%;
+    --ring: 140 65% 35%;
+
+    /* AAMUSTED Chat-specific tokens */
+    --chat-bg: 45 100% 98%;
+    --message-sent: 140 65% 35%;
+    --message-received: 45 100% 96%;
+    --message-sent-text: 45 100% 95%;
+    --message-received-text: 140 20% 8%;
+    --online-status: 120 60% 50%;
+    --typing-indicator: 45 85% 55%;
+
+    /* AAMUSTED Brand Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(140 65% 35%), hsl(45 85% 55%));
+    --gradient-chat: linear-gradient(180deg, hsl(45 100% 98%), hsl(45 50% 96%));
+    --gradient-overlay: linear-gradient(135deg, hsl(140 65% 35% / 0.9), hsl(45 85% 55% / 0.8));
+    --gradient-overlay-light: linear-gradient(135deg, hsl(140 20% 8% / 0.95), hsl(140 25% 12% / 0.9));
+    
+    /* Shadows */
+    --shadow-message: 0 1px 2px hsl(45 30% 88% / 0.5);
+    --shadow-elevated: 0 4px 12px hsl(140 65% 35% / 0.15);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 45 100% 98%;
+    --sidebar-foreground: 140 20% 8%;
+    --sidebar-primary: 140 65% 35%;
+    --sidebar-primary-foreground: 45 100% 95%;
+    --sidebar-accent: 45 85% 85%;
+    --sidebar-accent-foreground: 140 20% 8%;
+    --sidebar-border: 45 30% 88%;
+    --sidebar-ring: 140 65% 35%;
+  }
+
+  .dark {
+    --background: 140 20% 8%;
+    --foreground: 45 100% 95%;
+
+    --card: 140 25% 12%;
+    --card-foreground: 45 100% 95%;
+
+    --popover: 140 25% 12%;
+    --popover-foreground: 45 100% 95%;
+
+    --primary: 140 65% 35%;
+    --primary-foreground: 45 100% 95%;
+
+    --secondary: 140 15% 20%;
+    --secondary-foreground: 45 100% 95%;
+
+    --muted: 140 15% 20%;
+    --muted-foreground: 45 20% 70%;
+
+    --accent: 45 90% 60%;
+    --accent-foreground: 140 20% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 45 100% 95%;
+
+    --border: 140 15% 25%;
+    --input: 140 15% 20%;
+    --ring: 140 65% 35%;
+    --sidebar-background: 140 25% 12%;
+    --sidebar-foreground: 45 100% 95%;
+    --sidebar-primary: 140 65% 35%;
+    --sidebar-primary-foreground: 45 100% 95%;
+    --sidebar-accent: 140 15% 20%;
+    --sidebar-accent-foreground: 45 100% 95%;
+    --sidebar-border: 140 15% 25%;
+    --sidebar-ring: 140 65% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply text-foreground;
+  }
+}
